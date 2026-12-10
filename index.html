@@ -14,15 +14,13 @@
 <link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
 <style>
-/* Тема «Золото и олива» (как на афише) — одна для всех языков */
+/* Тема «Изумруд и золото» — одна для всех языков */
 :root, html[data-lang="ru"], html[data-lang="kz"], html[data-lang="uz"], html[data-lang="uzl"] {
-  --bg1:#f3e7cf; --bg2:#ead9b6; --panel1:#fbf4e4; --panel2:#f4e8cd; --card1:#fffaf0; --card2:#f6ecd6;
-  --glow:rgba(226,170,70,.30); --gold:#3e5222; --gold2:#b8862b; --text:#2e2818; --muted:#6c624b;
-  --line:rgba(184,134,43,.55); --line-soft:rgba(184,134,43,.28); --hover:rgba(184,134,43,.12);
-  --active1:rgba(184,134,43,.30); --active2:rgba(107,128,52,.14); --btn1:#55702c; --btn2:#3e5222; --input:rgba(255,255,255,.65);
+  --bg1:#04170e; --bg2:#0d3322; --panel1:#114029; --panel2:#082316; --card1:#164a33; --card2:#0c2b1d;
+  --glow:rgba(236,190,90,.24); --gold:#f5dc95; --gold2:#d6aa4c; --text:#f5f1e3; --muted:#c7d3b8;
+  --line:rgba(214,170,76,.52); --line-soft:rgba(214,170,76,.24); --hover:rgba(214,170,76,.12);
+  --active1:rgba(214,170,76,.32); --active2:rgba(40,130,85,.22); --btn1:#2f8a57; --btn2:#1b5a38; --input:rgba(0,0,0,.25);
 }
-.btn { color:#fffaf0 !important; }
-.btn.ghost, .btn.outline { color:var(--gold) !important; }
 * { box-sizing:border-box; }
 html, body { margin:0; }
 body { font-family:Arial, Helvetica, sans-serif; color:var(--text); min-height:100vh;
@@ -205,7 +203,7 @@ const CONFIG = {
     "kz": "платформасы",
     "uz": "платформаси"
   },
-  "logoSymbol": "🌳",
+  "logoSymbol": "<img src=\"logo.png\" alt=\"\" style=\"width:86%;height:86%;object-fit:contain\">",
   "welcome": {
     "ru": "Пространство для изучения и исследования родовой системы: законы рода, женская и мужская линии, родовые сценарии, отношения с родителями, родословная, техники работы с родом, расстановки, метафорические карты, 40-дневные марафоны, медитации, рабочие тетради и родовые ресурсы. Выберите раздел в меню слева",
     "kz": "Тектік жүйені зерттеуге арналған кеңістік: тек заңдары, әйел және ер желілері, тектік сценарийлер, ата-анамен қарым-қатынас, шежіре, текпен жұмыс істеу техникалары, орналастырулар, метафоралық карталар, 40 күндік марафондар, медитациялар, жұмыс дәптерлері және тектің ресурстары. Сол жақтағы мәзірден бөлімді таңдаңыз",
